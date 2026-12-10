@@ -1,20 +1,20 @@
 {
-  "name": "frequensee",
-  "package": "frequensee",
-  "version": "1.0.0",
-  "title": "مكتبة frequensee للغة APL",
-  "description": "مكتبة frequensee للغة APL. كلمات عربية للغة APL تلف حزمة frequensee.",
-  "entry": "frequensee_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "frequensee"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "frequensee"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-frequensee"
+ "name": "frequensee",
+ "package": "frequensee",
+ "version": "1.0.0",
+ "title": "مكتبة frequensee للغة APL",
+ "description": "توليد رسوم متحركة لتردّدات الصوت بأسماء عربية: الأشرطة المتحركة وإعداداتها.",
+ "entry": "frequensee_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "frequensee"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "frequensee"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-frequensee"
 }
